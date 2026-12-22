@@ -57,6 +57,7 @@ Recently, I write [A Survey on Future Frame Synthesis: Bridging Deterministic an
 ### Unsupervised Models
 | Time | Paper | Repo |
 | -------- | -------- | -------- |
+|arXiv26.04|[Zero-shot World Models Are Developmentally Efficient Learners](https://arxiv.org/abs/2604.10333)|[ZWM](https://github.com/awwkl/ZWM)|
 |ECCV22|[Optical Flow Training under Limited Label Budget via Active Learning](https://arxiv.org/pdf/2203.05053.pdf)|[optical-flow-active-learning-release](https://github.com/duke-vision/optical-flow-active-learning-release) ![Github stars](https://img.shields.io/github/stars/duke-vision/optical-flow-active-learning-release)
 |CVPR21|[SMURF: Self-Teaching Multi-Frame Unsupervised RAFT with Full-Image Warping](https://arxiv.org/abs/2105.07014)|[smurf](https://github.com/google-research/google-research/tree/master/smurf) GoogleResearch
 |CVPR21|[UPFlow: Upsampling Pyramid for Unsupervised Optical Flow Learning](https://openaccess.thecvf.com/content/CVPR2021/papers/Luo_UPFlow_Upsampling_Pyramid_for_Unsupervised_Optical_Flow_Learning_CVPR_2021_paper.pdf)|[UPFlow_pytorch](https://github.com/coolbeam/UPFlow_pytorch) ![Github stars](https://img.shields.io/github/stars/coolbeam/UPFlow_pytorch)
